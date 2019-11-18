@@ -1,3 +1,3 @@
 ## Workshop - Sensor Regulation
 
-Målet med projektet er, at udvikle et system, der kan overvåge og styre bygninger der er udstyret med forskellige sensorer. 
+We aim to create a system that can monitor and regulate buildings equipped with different sensors. 
